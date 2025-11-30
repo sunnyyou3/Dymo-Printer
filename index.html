@@ -1,0 +1,82 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!-- ACB DYMO LABEL -->
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>LTS - Student Technology and Repair Services Label Tag</title> 
+<script src="./dymo.connect.framework.js" type="text/javascript" charset="UTF-8"> </script>
+<!--<script src="../../../dymo.label.framework.js" type="text/javascript" charset="UTF-8"> </script>-->
+<script src="./printLabels.js" type="text/javascript" charset="UTF-8"> </script>
+<script src="./printerdata.js" type="text/javascript" charset="UTF-8"> </script>
+</head>
+
+<body>
+    <div style="margin: auto; max-width: 800px;">
+        <table border="0" cellpadding="0" cellspacing="0" width="800" height="70" valign="top">
+        <tr>
+        <td width="228" height="70" align="left" valign="middle" bgcolor="#502D0E">
+        &nbsp;&nbsp;<img src="./images/logo.jpg" width="228" height="48"></td>
+        <td width="228" height="70" align="left" valign="middle" bgcolor="#502D0E">
+        <font color="#FFFFFF" p style="font-size:16px" p style="font-family:arial">STUDENT TECHNOLOGY AND REPAIR SERVICES<BR><b><i>DYMO COMPUTER TAG</i></b></font>
+        </td>
+        </tr>
+        </table>
+        <br>
+        <br> 
+        <div id="errorText">
+
+        </div>
+
+        <div id="labelInputs">
+            <label for="labelTicketNumber">Ticket Number: LTS - </label>
+            <input type="text" id="labelTicketNumber" name="labelTicketNumber" placeholder="00000" size="10" ><br><br>
+            <label for="labelName">Full Name:</label>
+            <input type="text" id="labelName" name="labelName" placeholder="John Doe"><br><br>
+            <label for="labelEmail">Email:</label>
+            <input type="email" id="labelEmail" name="labelEmail" placeholder="JohnD" size="10">@lehigh.edu<br><br>
+        </div>
+
+        <form>
+            <label for="num_labels"> Number of labels to print</label>
+            <select name="num_labels" id="num_labels" required>
+                <option value="">Select an Option</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+            <br><br>
+            <label for="num_tags"> Number of tags to print</label>
+            <select name="num_tags" id="num_tags" required>
+                <option value="">Select an Option</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+            <br><br>
+            <input type="submit" id="printButton" value="Print">
+        </form>
+
+
+        <BR><BR>
+
+
+        <div id="labelImageDiv" style="position: relative; top: -270px; left: 400px;">
+            <h1>Tag Preview</h1>
+            <div style="background-color: gray; width: 200px;">             
+                <img id="labelImageLeft" src="" alt="label preview" style="position: relative; top: 2px; left: 2px;"/>
+            </div>
+            <h1>Label Preview</h1>
+            <div style="background-color: gray; width: 415px; height: 245px;">
+                <img id="labelImageRight" src="" alt="label preview" style="position: relative; top: 2px; left: 2px;"/>
+            </div>
+        </div>
+    </div>
+ 
+ 
+
+</body></html>
